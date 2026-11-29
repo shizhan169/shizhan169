@@ -1,30 +1,30 @@
-# 你好，我是石展 👋
+# Hi, I'm Shi Zhan 👋
 
-上海交通大学电子信息专业硕士在读（生物医学工程方向），本科华中科技大学生物制药。正在从脑影像与阿尔茨海默病研究转向互联网 Agent / 大模型应用开发。
+Master's student in Electronic Information (Biomedical Engineering) at Shanghai Jiao Tong University, expected Mar 2028. B.S. in Biopharmaceutical Engineering from Huazhong University of Science and Technology. Moving from brain imaging and Alzheimer's research into Agent / LLM application development.
 
-## 🔭 现在在做什么
+## 🔭 What I'm working on
 
-**[MedEvidence Agent](https://github.com/shizhan169/med-evidence-agent)** — 带引用溯源的医学文献问答 Agent，首个垂类是医学文献，架构通用。
+**[MedEvidence Agent](https://github.com/shizhan169/med-evidence-agent)** — a citation-grounded literature QA agent. First vertical is medical literature; the architecture is general-purpose.
 
-- LangGraph 动态路由 + Planner-Executor，结构化任务拆解与多工具协作
-- 混合检索（bge-m3 + BM25，RRF 融合），30 篇文献、5085 个片段，引用精确到页码
-- Qwen-VL 真读图、MCP PubMed 外部检索、引用核查与部分回答 / 拒答
-- Harness 运行控制、FastAPI + Streamlit、Docker 部署，443 个自动化测试
+- LangGraph dynamic routing + Planner-Executor, structured task decomposition and multi-tool orchestration
+- Hybrid retrieval (bge-m3 + BM25, RRF fusion) over 30 papers and 5,085 chunks, citations pinned to page numbers
+- Qwen-VL chart reading, MCP PubMed external search, citation verification with partial answers and refusals
+- Harness run control, FastAPI + Streamlit, Docker deployment, 443 automated tests passing
 
-## 🧰 技术栈
+## 🧰 Tech stack
 
-- **语言与工具**：Python、C++、Linux、Git、Conda
-- **LLM / Agent**：LangGraph、RAG、Prompt Engineering、Function Calling、MCP
-- **后端与部署**：FastAPI、Pydantic、Streamlit、Docker、SQLite、LangSmith
-- **深度学习**：PyTorch、scikit-learn、Transformer、Hugging Face
-- **数据处理**：NumPy、Pandas、Matplotlib、FreeSurfer
+- **Languages & tools**: Python, C++, Linux, Git, Conda
+- **LLM / Agent**: LangGraph, RAG, Prompt Engineering, Function Calling, MCP
+- **Backend & deployment**: FastAPI, Pydantic, Streamlit, Docker, SQLite, LangSmith
+- **Deep learning**: PyTorch, scikit-learn, Transformer, Hugging Face
+- **Data**: NumPy, Pandas, Matplotlib, FreeSurfer
 
-## 🎓 科研背景
+## 🎓 Research background
 
-- 脑影像分析与阿尔茨海默病进展建模（ADNI、NACC 纵向数据）
-- 纵向脑结构常模研究（C-Norm、B-Norm、Rate-Norm；LME、GAMM、GAMLSS）
-- 医学影像辅助的疾病进展建模与治疗获益探索
+- Brain imaging analysis and Alzheimer's progression modeling (ADNI, NACC longitudinal data)
+- Longitudinal brain-structure normative modeling (C-Norm, B-Norm, Rate-Norm; LME, GAMM, GAMLSS)
+- Imaging-assisted disease progression modeling and treatment benefit exploration
 
-## 🎯 在找
+## 🎯 Looking for
 
-上海 Agent / 大模型应用开发日常实习（每周可到岗 4–5 天），先去中小型互联网 / AI 公司积累真实开发经验。
+A daily internship in Agent / LLM application development in Shanghai (available 4–5 days a week), starting at a small-to-medium internet / AI company to gain real development experience.
